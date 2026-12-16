@@ -1,0 +1,64 @@
+# PyPI dependencies for this repo's Python helper scripts (support/ + skills/*/scripts).
+# Core (light) set is active below. Optional/heavy groups are commented out —
+# uncomment what you need, or see REQUIREMENTS.md for per-group install commands.
+# Versions intentionally unpinned; install current compatible releases.
+
+# --- Core — HTTP / parsing / crypto (light; most web & recon scanners) ---
+requests
+urllib3
+certifi
+httpx
+PyYAML
+cryptography
+PyJWT
+dnspython
+defusedxml
+
+# --- Binary analysis / reverse engineering / exploit dev ---
+# capstone
+# unicorn    # Unicorn CPU emulator (the `unicorn` project)
+# lief
+# pefile
+# pwntools    # imports as `pwn`
+# z3-solver    # imports as `z3`
+# triton            # RE dynamic-analysis framework **Triton** (Quarkslab). `pip install triton` installs the unrelated GPU compiler — install Triton from its own project/package instead.
+# yara-python    # imports as `yara`; bundles/needs libyara
+# yara-x    # imports as `yara_x`
+# ssdeep    # needs system libfuzzy (e.g. `apt install libfuzzy-dev`)
+# python-tlsh    # imports as `tlsh`
+
+# --- Cloud / Active Directory / network ---
+# boto3
+# botocore    # usually pulled in by boto3
+# ldap3
+# impacket
+# scapy    # raw sockets usually need root
+
+# --- AI / ML (model extraction, RAG, embeddings) — heavy ---
+# numpy
+# torch    # large (~GB); CUDA build optional
+# torchvision
+# transformers
+# sentence-transformers    # imports as `sentence_transformers`
+# chromadb
+
+# --- LLM agent / autopilot layer (bughunter engine) — optional ---
+# anthropic
+# litellm
+# ollama
+# langchain-community
+# langchain-core
+# langchain-ollama
+# langgraph
+
+# --- Browser automation ---
+# playwright    # run `playwright install chromium` for browsers (this cloud env pre-installs Chromium)
+
+# --- Mobile (APK/manifest analysis) ---
+# androguard
+
+# --- Forensics / reporting / imaging ---
+# python-evtx    # imports as `Evtx`
+# Pillow    # imports as `PIL`
+# openpyxl
+

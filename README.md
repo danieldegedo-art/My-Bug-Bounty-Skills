@@ -28,6 +28,14 @@ Several skills call helper scripts that originally lived at their home repo's ro
 
 > Note: `skills/<name>/scripts/` files (e.g. the OSINT skills' own `secret_scan.py` / `h1_reference.py`) already shipped inside their skill folders and were kept there — only genuinely external helpers were pulled into `support/`. Each pulled package is copied whole, so its own internal imports stay intact when run from its `support/<repo>/` root.
 
+### Running the scripts — PyPI dependencies
+
+The scripts aren't vendored with their third-party libraries. **[`REQUIREMENTS.md`](REQUIREMENTS.md)** documents every PyPI package the Python helpers import (across both `support/` and `skills/*/scripts/`), grouped by purpose, with per-group `pip install` commands and native-library caveats. **[`requirements.txt`](requirements.txt)** installs the light core set; heavier/optional groups (binary-RE, cloud/AD, ML, the LLM autopilot layer) are listed commented-out — uncomment what you need.
+
+```bash
+pip install -r requirements.txt   # core; see REQUIREMENTS.md for the rest
+```
+
 ## Skill count by source repository
 
 | Source repo | Skills |
