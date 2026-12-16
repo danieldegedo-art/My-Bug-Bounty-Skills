@@ -19,8 +19,8 @@ cd "$REPO_ROOT" || { echo "FAIL: cannot cd to repo root $REPO_ROOT" >&2; exit 1;
 NO_NET=false
 [ "${1:-}" = "--no-net" ] && NO_NET=true
 
-SECRET_SCAN="skills/offensive-osint/scripts/secret_scan.py"
-H1="skills/offensive-osint/scripts/h1_reference.py"
+SECRET_SCAN="skills/offensive-osint-cosint/scripts/secret_scan.py"
+H1="skills/offensive-osint-cosint/scripts/h1_reference.py"
 fail=0
 pass() { printf '  \033[32m✓\033[0m %s\n' "$1"; }
 bad()  { printf '  \033[31m✗ %s\033[0m\n' "$1"; fail=1; }
@@ -66,7 +66,7 @@ done
 
 # 5. sync-skill-content.sh --check runs cleanly (no-op without docs/full-skills/).
 echo "[5] sync-skill-content.sh --check"
-if ./scripts/sync-skill-content.sh --check >/dev/null 2>&1; then
+if ./support/claude-osint/scripts/sync-skill-content.sh --check >/dev/null 2>&1; then
   pass "sync --check exited 0"
 else
   bad "sync --check failed"

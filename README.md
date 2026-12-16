@@ -10,6 +10,23 @@ Each skill lives in `skills/<name>/` with its own `SKILL.md` (plus any `referenc
   - `-abh` = Agentic-Bug-Hunter · `-cbh` = Claude-BugHunter · `-cosint` = Claude-OSINT · `-cred` = Claude-Red · `-oc` = offensive-claude
   - `bug-bounty-abh-master` is the 48 KB monolithic master skill from the Agentic-Bug-Hunter repo root (single-file; it references that repo's tooling).
 - One exact duplicate was de-duplicated: `reverse-engineer-anything` existed identically in `rea/.agents/` and `rea/.cursor-plugin/`; a single copy was kept.
+- `skills/references/` is **not a skill** — it is offensive-claude's shared cross-skill reference library (50 vuln-class / evidence-standard docs that several skills link to as `skills/references/*.md`). It has no `SKILL.md`.
+
+## Helper scripts & shared resources (`support/`)
+
+Several skills call helper scripts that originally lived at their home repo's root (outside its `skills/` folder). Those were pulled in so the skills stay self-contained, namespaced per source repo under `support/` to avoid cross-repo collisions (e.g. two different `engine/` packages). The path references inside the affected skills were repointed to these locations.
+
+| Location | What it is |
+|---|---|
+| `support/agentic-bug-hunter/bughunter/` | The full `bughunter` Python package — the `tools/` catalogue (~50 scanners/orchestrators), plus `memory/`, `agents/`, `mcp/`, `wordlists/`. |
+| `support/offensive-claude/engine/` | Engagement engine (`engine.py`, rebuttal/scorecard/tracer, etc.). |
+| `support/offensive-claude/templates/` | Scope / finding / report / threat-model templates referenced by the discipline skills. |
+| `support/claude-bughunter/engine/` | Claude-BugHunter's engine (`diff.py`, `scope.py`, `skill_map.py`, tests). |
+| `support/claude-bughunter/scripts/install.sh` | Installer referenced by the toolkit skills. |
+| `support/claude-osint/scripts/` | claude-osint repo-maintenance helpers (`sync-skill-content.sh`, identifier scanners). |
+| `support/rea/scripts/`, `support/rea/src/kuna/` | rea release/CI helper scripts and the Kuna string-inventory sources its maintenance skills analyze. |
+
+> Note: `skills/<name>/scripts/` files (e.g. the OSINT skills' own `secret_scan.py` / `h1_reference.py`) already shipped inside their skill folders and were kept there — only genuinely external helpers were pulled into `support/`. Each pulled package is copied whole, so its own internal imports stay intact when run from its `support/<repo>/` root.
 
 ## Skill count by source repository
 

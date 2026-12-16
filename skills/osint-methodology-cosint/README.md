@@ -48,7 +48,7 @@ Highlights:
 
 ```bash
 # Local Claude Code install
-cp SKILL.md ~/.claude/skills/osint-methodology/SKILL.md
+cp SKILL.md ~/.claude/skills/osint-methodology-cosint/SKILL.md
 
 # Or attach to a Claude.ai project / Claude API system prompt
 # (paste contents of SKILL.md as project knowledge)

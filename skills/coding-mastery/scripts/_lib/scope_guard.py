@@ -12,7 +12,7 @@ Host extraction is byte-for-byte what an HTTP client sees: targets are parsed th
 same URL-authority logic as urllib/requests/curl, so userinfo tricks like
 "in-scope.com:80@evil.com" resolve to evil.com (the real connection host) and are denied.
 
-Scope file (JSON), see templates/scope/scope.schema.json:
+Scope file (JSON), see support/offensive-claude/templates/scope/scope.schema.json:
   {
     "engagement": "ACME-2026-Q2",
     "in_scope":     ["acme.com", "*.acme.com", "203.0.113.0/24", "198.51.100.7",

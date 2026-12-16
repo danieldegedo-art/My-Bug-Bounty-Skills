@@ -169,7 +169,7 @@ RIGHT (spray order, distributes failures):
   ...
 ```
 
-Our `bughunter/tools/_spray_http_form.py` and `_spray_oauth.py` enforce spray order.
+Our `support/agentic-bug-hunter/bughunter/tools/_spray_http_form.py` and `_spray_oauth.py` enforce spray order.
 
 ---
 
@@ -260,7 +260,7 @@ Natural user instinct is `--post-data "username={USER}&password={PASSWORD}"`. Ou
 
 `theHarvester -f recon/<target>/osint/theharvester` does NOT write to that path. It writes `theharvester.json` to `$PWD` (the directory you ran the command from).
 
-**Fix:** `bughunter/tools/osint_employees.sh` wraps the call in `(cd "$OUT_DIR" && theHarvester ... -f theharvester)`. If you invoke theHarvester directly, `cd` first.
+**Fix:** `support/agentic-bug-hunter/bughunter/tools/osint_employees.sh` wraps the call in `(cd "$OUT_DIR" && theHarvester ... -f theharvester)`. If you invoke theHarvester directly, `cd` first.
 
 ### Pitfall 5 — CrossLinked / theHarvester returning 0 emails
 
@@ -372,10 +372,10 @@ When our default tool fails or you want to swap, here's the practical ladder. To
 ## DEEP DIVE
 
 For the underlying tools' own docs:
-- `bughunter/tools/wordlist_engine.sh -h`
-- `bughunter/tools/osint_employees.sh -h`
-- `bughunter/tools/breach_checker.py -h`
-- `bughunter/tools/spray_orchestrator.sh -h`
+- `support/agentic-bug-hunter/bughunter/tools/wordlist_engine.sh -h`
+- `support/agentic-bug-hunter/bughunter/tools/osint_employees.sh -h`
+- `support/agentic-bug-hunter/bughunter/tools/breach_checker.py -h`
+- `support/agentic-bug-hunter/bughunter/tools/spray_orchestrator.sh -h`
 
 ---
 

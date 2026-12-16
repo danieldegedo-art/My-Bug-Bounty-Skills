@@ -40,7 +40,7 @@ CWE+CVSS+ATT&CK+evidence, and the automated checks pass. Gate FAIL → fix the g
 4. **Recall prior intel:** at recon/weaponize, `/engage.memory recall` to start from what worked.
 5. **Findings:** **REQUIRED:** finding-discipline — nothing is `[CONFIRMED]` without proof.
 6. **Phase 8 (report):** record confirmed findings to engagement-memory; generate the report.
-7. **Optional autopilot:** `engine/engine.py` runs the phases under a budget/loop/trace with `--resume`
+7. **Optional autopilot:** `support/offensive-claude/engine/engine.py` runs the phases under a budget/loop/trace with `--resume`
    (`/engage.pickup`); offensive actions stay operator-gated.
 
 ## Red Flags — STOP, back up a phase

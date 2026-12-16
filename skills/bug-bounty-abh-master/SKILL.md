@@ -50,7 +50,7 @@ Full pipeline: Recon -> Learn -> Hunt -> Validate -> Report. One skill for every
 16. **TWO-EYE APPROACH** -- combine systematic testing (checklist) with anomaly detection (watch for unexpected behavior)
 17. **T-SHAPED KNOWLEDGE** -- go DEEP in one area and BROAD across everything else
 
-> **For the full hunting methodology** — 5-phase non-linear workflow, developer psychology framework, session discipline, tool routing by phase, and Wide/Deep route selection — see **`skills/bb-methodology/SKILL.md`**.
+> **For the full hunting methodology** — 5-phase non-linear workflow, developer psychology framework, session discipline, tool routing by phase, and Wide/Deep route selection — see **`skills/bb-methodology-abh/SKILL.md`**.
 
 ---
 
@@ -1212,12 +1212,12 @@ To use this as a Claude Code skill, copy this file to your skills directory:
 ```bash
 # Option A: Clone the repo and link the skill
 git clone https://github.com/Awarexone/Agentic-Bug-Hunter.git ~/.claude/skills/bug-bounty
-ln -s ~/.claude/skills/bug-bounty/SKILL.md ~/.claude/skills/bug-bounty/SKILL.md
+ln -s ~/.claude/skills/bug-bounty-abh/SKILL.md ~/.claude/skills/bug-bounty-abh/SKILL.md
 
 # Option B: Direct copy
 mkdir -p ~/.claude/skills/bug-bounty
 curl -s https://raw.githubusercontent.com/Awarexone/Agentic-Bug-Hunter/main/SKILL.md \
-  -o ~/.claude/skills/bug-bounty/SKILL.md
+  -o ~/.claude/skills/bug-bounty-abh/SKILL.md
 ```
 
 Then in Claude Code, this skill loads automatically when you ask about bug bounty, recon, or vulnerability hunting.

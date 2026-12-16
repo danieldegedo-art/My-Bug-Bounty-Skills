@@ -22,7 +22,7 @@ drift is where bugs hide.** This skill keeps the model complete and re-checks it
 
 ## The model (JSON, materialized from recon)
 
-`threat-model.json` (see `templates/threat-model/`): five required lists —
+`threat-model.json` (see `support/offensive-claude/templates/threat-model/`): five required lists —
 `assets`, `entry_points`, `trust_boundaries`, `attck` (technique ids), `mitigations`.
 
 ```bash

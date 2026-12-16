@@ -8,7 +8,7 @@ Two jobs:
      boundary that wasn't in the reviewed model is UNREVIEWED attack surface - the novel value for
      long-running engagements. `/engage.gate` runs drift and refuses to advance on un-acknowledged drift.
 
-Threat model JSON shape (materialized from recon-osint; see templates/threat-model/):
+Threat model JSON shape (materialized from recon-osint; see support/offensive-claude/templates/threat-model/):
   {"assets":[...], "entry_points":[...], "trust_boundaries":[...],
    "attck":["T1190", ...], "mitigations":[...]}
 

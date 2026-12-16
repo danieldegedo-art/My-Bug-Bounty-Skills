@@ -69,8 +69,8 @@ Highlights:
 
 ```bash
 # Local Claude Code install
-cp SKILL.md ~/.claude/skills/offensive-osint/SKILL.md
-cp scripts/secret_scan.py ~/.claude/skills/offensive-osint/scripts/secret_scan.py
+cp SKILL.md ~/.claude/skills/offensive-osint-cbh/SKILL.md
+cp scripts/secret_scan.py ~/.claude/skills/offensive-osint-cbh/scripts/secret_scan.py
 
 # Or attach to a Claude.ai project / Claude API system prompt
 ```

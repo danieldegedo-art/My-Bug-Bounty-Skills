@@ -11,7 +11,7 @@ prepares notes; it does not authorize merging, tagging, or publishing.
 owns the workflow guards, PR-body format, and publication checks; read it
 before finalizing. This skill adds the editorial judgment.
 
-`npm run release:notes -- SUBCOMMAND` runs `scripts/release-notes.mjs`.
+`npm run release:notes -- SUBCOMMAND` runs `support/rea/scripts/release-notes.mjs`.
 `inventory` needs an authenticated `gh`. `record`, `check`, and `render` work
 offline from a saved inventory and complete local Git history; `check` and
 `render` read `CHANGELOG.md` unless `--notes FILE` is given. Output files are
@@ -59,7 +59,7 @@ version/date/link heading. Use single-line Markdown list items under:
 - `### Changes`: capabilities and meaningful behavior changes.
 - `### Fixes`: reliability, correctness, compatibility, and safety fixes.
 - `### ⚠ BREAKING CHANGES`: retain when applicable. Before publication,
-  `scripts/verify-release-checkpoint.mjs` requires every in-range breaking
+  `support/rea/scripts/verify-release-checkpoint.mjs` requires every in-range breaking
   commit (`type!:` subject or `BREAKING CHANGE:` footer) to be linked from
   this section by its PR or commit, or to have each footer's migration wording
   present here. Keep those links when regrouping.

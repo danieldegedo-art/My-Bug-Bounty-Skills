@@ -17,8 +17,8 @@ triggers:
 # Run: claude-osint
 
 `claude-osint` is **not an app** — it's a Claude *skills package*. Its product
-is two `SKILL.md` files (`skills/offensive-osint/`, `skills/osint-methodology/`)
-plus two runnable Python helpers under `skills/offensive-osint/scripts/`. There
+is two `SKILL.md` files (`skills/offensive-osint-cosint/`, `skills/osint-methodology-cosint/`)
+plus two runnable Python helpers under `skills/offensive-osint-cosint/scripts/`. There
 is no GUI, server, or TUI. "Running it" means: the SKILL.md frontmatter parses
 and is complete (that's what Claude loads), and the helper scripts work.
 
@@ -60,16 +60,16 @@ Verified this session:
 
 ```bash
 # Secret scanner — stdin
-printf 'AKIAIOSFODNN7EXAMPLE\n' | python3 skills/offensive-osint/scripts/secret_scan.py
+printf 'AKIAIOSFODNN7EXAMPLE\n' | python3 skills/offensive-osint-cosint/scripts/secret_scan.py
 # -> {"pattern": "AWS_ACCESS_KEY", "severity": "critical", ...}
 
 # Secret scanner — scan a directory tree (JSONL, one finding per line)
-python3 skills/offensive-osint/scripts/secret_scan.py skills/
+python3 skills/offensive-osint-cosint/scripts/secret_scan.py skills/
 
 # HackerOne reference helper (needs network)
-python3 skills/offensive-osint/scripts/h1_reference.py --top-voted --limit 3
-python3 skills/offensive-osint/scripts/h1_reference.py --top-bounty --limit 3
-python3 skills/offensive-osint/scripts/h1_reference.py --top-voted --query "XSS" --pages 3
+python3 skills/offensive-osint-cosint/scripts/h1_reference.py --top-voted --limit 3
+python3 skills/offensive-osint-cosint/scripts/h1_reference.py --top-bounty --limit 3
+python3 skills/offensive-osint-cosint/scripts/h1_reference.py --top-voted --query "XSS" --pages 3
 
 # Install the skills for Claude to load
 cp -r skills/* ~/.claude/skills/

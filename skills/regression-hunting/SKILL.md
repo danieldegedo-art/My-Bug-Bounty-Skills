@@ -29,8 +29,8 @@ tested yet.
 ## Deterministic Backing
 
 The diff itself is **not** LLM judgment — it's a pure function over two JSON manifests
-(`engine/diff.py`, unit-tested in `engine/test_diff.py`), the same trust model as
-`engine/scope.py`. The LLM layer only decides *what to do* with the diff, never whether
+(`support/claude-bughunter/engine/diff.py`, unit-tested in `support/claude-bughunter/engine/test_diff.py`), the same trust model as
+`support/claude-bughunter/engine/scope.py`. The LLM layer only decides *what to do* with the diff, never whether
 something changed.
 
 ```bash
@@ -56,7 +56,7 @@ appearing from the second run onward.
      is a regression in someone else's fix, often a quick, high-confidence report.
    - New ranked-surface entries → feed straight into `/hunt target.com --vuln-class
      <bug_classes from the diff>` instead of re-running the full surface.
-   - Tech-stack drift → check `engine/skill_map.py`'s `TECH_SKILL` table for a
+   - Tech-stack drift → check `support/claude-bughunter/engine/skill_map.py`'s `TECH_SKILL` table for a
      newly-applicable tech-specific skill (e.g. target added Next.js → load
      `hunt-nextjs`).
    - New hosts with no ranked surface yet → run `/surface target.com` to rank them, then

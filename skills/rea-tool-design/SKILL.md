@@ -62,7 +62,7 @@ When adding or revising contracts and services:
 - Reuse shared application runners (`executeArtifactInspection`,
   `executeProviderOperation`, `executeRetainedSummaryOperation`) instead of
   adding pass-through wrapper services, and migrate callers directly with zero
-  re-export shims (grep `stryker*.config.mjs`, `scripts/ci/scopes.mjs`, and
+  re-export shims (grep `stryker*.config.mjs`, `support/rea/scripts/ci/scopes.mjs`, and
   `tests/boundary/cli/cliStartupImports.test.ts` whenever moving or deleting
   files).
 

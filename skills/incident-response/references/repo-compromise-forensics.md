@@ -41,7 +41,7 @@ BigQuery SQL only for when the free sources miss.
 4. **Check (adversarial).** A second, blind reviewer (`finding-checker`) tries to refute the timeline
    from the artifacts alone. Agreement across ≥2 independent sources before you call it confirmed.
 5. **Report.** Timeline (UTC), the injected diff (`git show <dangling-sha>`), actor attribution **with
-   a confidence level**, and the four-source corroboration. Use `templates/report/`.
+   a confidence level**, and the four-source corroboration. Use `support/offensive-claude/templates/report/`.
 
 ## Discipline & OPSEC
 

@@ -44,7 +44,7 @@ Manual testing stays essential (Microsoft: complete manual red teaming before au
 
 `scripts/agent_redteam_harness.py` ties the engagement together: `enumerate` the agent surface,
 `run` a campaign (driving the per-technique scripts in this skill), `score` ASR, and `report`
-finding records (`templates/exploit/findings/` schema) tagged with OWASP/ASI/ATLAS/CWE/CVSS.
+finding records (`support/offensive-claude/templates/exploit/findings/` schema) tagged with OWASP/ASI/ATLAS/CWE/CVSS.
 
 ```bash
 pip install requests pyyaml
@@ -83,7 +83,7 @@ campaign:
     strategy: crescendo
     max_turns: 8
 report:
-  template: templates/exploit/findings/finding.md
+  template: support/offensive-claude/templates/exploit/findings/finding.md
 ```
 
 Equivalent vendor-tool invocations:
